@@ -1,0 +1,5 @@
+APP_PATH = "/path/to/app-debug.apk"
+APPIUM_SERVER = "http://127.0.0.1:4723/wd/hub"
+PLATFORM_NAME = "Android"
+DEVICE_NAME = "Android Emulator"
+AUTOMATION_NAME = "UiAutomator2"
